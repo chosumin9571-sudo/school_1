@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>대학생 장학금 · 대외활동 정보</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero hero-blue">
+        <p class="sub">Scholarship & Activity Recommender</p>
+        <h1>대학생 장학금 · 대외활동 정보 📚</h1>
+      </section>
+
+      <nav class="nav glass-soft">
+        <button data-page="all" class="tab active">전체</button>
+        <button data-page="scholarships" class="tab">장학금</button>
+        <button data-page="activities" class="tab">대외활동</button>
+        <button data-page="bookmarks" class="tab">북마크</button>
+      </nav>
+
+      <section class="filters glass-panel">
+        <input id="keyword" type="text" placeholder="키워드 검색 (예: 장학금, 마케팅)" />
+        <select id="status">
+          <option value="전체">전체</option>
+          <option value="모집중">모집중</option>
+          <option value="마감임박">마감임박</option>
+          <option value="마감">마감</option>
+        </select>
+      </section>
+
+      <p id="count" class="count"></p>
+
+      <section id="cards" class="cards"></section>
+    </main>
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-bg" data-close="true"></div>
+      <article class="modal-panel glass-panel">
+        <button id="closeModal" class="close">닫기</button>
+        <p id="mSource" class="m-source"></p>
+        <h2 id="mTitle"></h2>
+        <img id="mPoster" alt="포스터" />
+        <div id="mInfo" class="m-info"></div>
+        <div class="m-actions">
+          <a id="mApply" target="_blank" rel="noreferrer">신청서/지원 찾기</a>
+          <a id="mSourceLink" target="_blank" rel="noreferrer">출처 공고 찾기</a>
+        </div>
+      </article>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
